@@ -16,6 +16,7 @@
 <manifest>
   <remote fetch="https://gitee.com/openharmony" name="origin" review="https://openharmony.gitee.com/openharmony/"/>
   <remote fetch="https://gitcode.com/openharmony" name="gitcode" review="https://gitcode.com/openharmony/"/>
+  <remote fetch="https://gitcode.com/zengjy" name="ohdiff-gitcode"/>
   <default remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1" sync-j="4"/>
 
   <project groups="default,ohos:standard,ohos:system" name="inputmethod_imf" path="base/inputmethod/imf" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
@@ -211,6 +212,7 @@
   <project groups="default,ohos:standard,ohos:system" name="filemanagement_disk_manager" path="foundation/filemanagement/disk_manager" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
   <project groups="default,ohos:standard,ohos:system" name="filemanagement_user_file_service" path="foundation/filemanagement/user_file_service" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
   <project groups="default,ohos:standard,ohos:system" name="filemanagement_app_file_service" path="foundation/filemanagement/app_file_service" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
+  <project groups="default,ohos:standard,ohos:system" name="ohdiff-deps" path="foundation/filemanagement/app_file_service/tests/example/ohdiff/third_party/sources" remote="ohdiff-gitcode" revision="69b961d1db3fe67316dfe3d6c49bc7ea9b71419c" upstream="refs/heads/main" clone-depth="1"/>
   <project groups="default,ohos:mini,ohos:small,ohos:standard,ohos:system" name="global_i18n" path="base/global/i18n" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
   <project groups="default,ohos:standard,ohos:system" name="global_resource_management" path="base/global/resource_management" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
   <project groups="default,ohos:standard,ohos:system" name="global_timezone" path="base/global/timezone" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
