@@ -543,4 +543,5 @@
   <project groups="default,ohos:standard,ohos:system" name="third_party_opus" path="third_party/opus" remote="gitcode" revision="master"/>
   <project groups="default,ohos:standard,ohos:system" name="third_party_opencore-amr" path="third_party/opencore-amr" remote="gitcode" revision="master"/>
   <project groups="default,ohos:mini,ohos:small,ohos:standard,ohos:system" name="commonlibrary_qrcode_generator" path="commonlibrary/qrcode_generator" remote="gitcode" revision="master"/>
+  <project groups="default,ohos:standard,ohos:system" name="communication_nearlink_service" path="foundation/communication/nearlink_service" remote="gitcode" revision="master"/>
 </manifest>
