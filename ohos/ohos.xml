@@ -39,7 +39,6 @@
   <project groups="default,ohos:standard,ohos:system" name="communication_netmanager_ext" path="foundation/communication/netmanager_ext" remote="gitcode" revision="master"/>
   <project groups="default,ohos:mini,ohos:small" name="communication_wifi_aware" path="foundation/communication/wifi_aware" remote="gitcode" revision="master"/>
   <project groups="default,ohos:mini,ohos:small" name="communication_wifi_lite" path="foundation/communication/wifi_lite" remote="gitcode" revision="master"/>
-  <project groups="default,ohos:standard,ohos:system" name="communication_nearlink_service" path="foundation/communication/nearlink_service" remote="gitcode" revision="master"/>
   <project groups="default,ohos:standard,ohos:system" name="third_party_elfio" path="third_party/elfio" remote="gitcode" revision="master"/>
   <project groups="default,ohos:standard,ohos:system" name="base_location" path="base/location/location" remote="gitcode" revision="master"/>
   <project groups="default,ohos:standard,ohos:system,ohos:chipset" name="customization_config_policy" path="base/customization/config_policy" remote="gitcode" revision="master"/>
