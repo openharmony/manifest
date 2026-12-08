@@ -16,6 +16,7 @@
 <manifest>
   <remote fetch="https://gitee.com/openharmony" name="origin" review="https://openharmony.gitee.com/openharmony/"/>
   <remote fetch="https://gitcode.com/openharmony" name="gitcode" review="https://gitcode.com/openharmony/"/>
+  <remote fetch="https://gitcode.com/CPF-ApplicationTPC" name="gitcode-cpf-applicationtpc"/>
   <default remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1" sync-j="4"/>
 
   <project groups="default,ohos:standard,ohos:system" name="inputmethod_imf" path="base/inputmethod/imf" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
@@ -543,4 +544,5 @@
   <project groups="default,ohos:standard,ohos:system" name="third_party_opus" path="third_party/opus" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
   <project groups="default,ohos:standard,ohos:system" name="third_party_opencore-amr" path="third_party/opencore-amr" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
   <project groups="default,ohos:mini,ohos:small,ohos:standard,ohos:system" name="commonlibrary_qrcode_generator" path="commonlibrary/qrcode_generator" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
+  <project groups="default,ohos:standard,ohos:system" name="osgearth" path="applications/standard/osgearth" remote="gitcode-cpf-applicationtpc" revision="refs/heads/main"/>
 </manifest>
