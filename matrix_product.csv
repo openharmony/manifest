@@ -167,8 +167,8 @@ hiviewdfx_hisysevent,@ohos/hiviewdfx_hisysevent,N,Y,N,Y,Y,Y,Y,Y,N,Y,N,Y,N,N,Y,Y,
 hiviewdfx_hiview,@ohos/hiviewdfx_hiview,N,N,N,Y,Y,Y,Y,Y,N,Y,N,Y,N,N,Y,Y,Y,N,N,N,Y,Y,Y,N,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,Y,N,N,N,N,N,Y,N,N,N,,N,N,,,,,Y,Y,,Y,N
 hiviewdfx_hiview_lite,@ohos/hiviewdfx_hiview_lite,N,N,N,Y,Y,Y,Y,Y,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,Y,Y,Y,Y,Y,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,N,,N,N,,Y,,,,,,,Y
 hiviewdfx_api_metrics,@ohos/hiviewdfx_api_metrics,N,Y,N,Y,Y,Y,Y,Y,N,Y,N,Y,N,N,Y,Y,Y,N,N,N,Y,Y,Y,N,Y,Y,N,N,N,N,N,Y,N,N,N,N,N,Y,Y,Y,N,N,N,N,N,Y,Y,Y,N,,N,N,,,,,Y,Y,,Y,Y
-interface_sdk-js,@ohos/interface_sdk_js,N,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,N,Y,N,N,Y,N,N,N,Y,N,N,N,N,N,N,N,N,N,N,N,Y,Y,Y,N,N,N,Y,Y,Y,Y,Y,Y,Y,Y,Y,N,N,N,,Y,Y,,,,,Y,Y,,Y,N
-interface_sdk_c,@ohos/interface_sdk_c,N,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,N,N,N,N,N,N,N,N,Y,N,N,N,N,N,N,N,N,N,N,N,Y,Y,Y,N,N,N,Y,Y,Y,Y,Y,Y,Y,Y,Y,N,N,N,,Y,Y,,,,,Y,Y,,Y,N
+interface_sdk-js,@ohos/interface_sdk_js,N,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,N,Y,N,N,Y,N,N,N,Y,N,N,N,N,N,N,N,N,N,N,N,Y,Y,Y,N,N,N,N,Y,Y,Y,Y,Y,Y,Y,Y,N,N,N,,Y,Y,,,,,Y,Y,,Y,N
+interface_sdk_c,@ohos/interface_sdk_c,N,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,N,N,N,N,N,N,N,N,Y,N,N,N,N,N,N,N,N,N,N,N,Y,Y,Y,N,N,N,N,Y,Y,Y,Y,Y,Y,Y,Y,N,N,N,,Y,Y,,,,,Y,Y,,Y,N
 iothardware_peripheral,@ohos/iothardware_peripheral,N,N,N,Y,Y,Y,Y,Y,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,Y,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,,N,N,,,,,,,,,Y
 kernel_linux,@ohos/kernel_linux,N,N,N,Y,Y,Y,Y,Y,N,Y,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,N,N,N,N,N,N,Y,Y,Y,N,N,N,N,N,N,Y,Y,N,,N,N,,,,,Y,Y,,Y,N
 kernel_linux_config,@ohos/kernel_linux_config,N,N,N,Y,Y,Y,Y,Y,N,Y,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,Y,Y,N,N,N,N,N,N,Y,Y,Y,N,N,N,N,N,N,N,N,N,,N,N,,Y,,,Y,Y,,Y,N
@@ -624,7 +624,7 @@ telephony_telephony_cangjie_wrapper,@telephony_cangjie_wrapper,N,N,N,Y,Y,Y,Y,Y,N
 arkweb_arkweb_cangjie_wrapper,@arkweb_cangjie_wrapper,N,N,N,Y,Y,Y,Y,Y,N,Y,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,N,N,N,N,Y,Y,N,N,N,N,N,N,N,N,N,N,,N,,,,,N,N,,,,N
 window_window_cangjie_wrapper,@window_cangjie_wrapper,N,N,N,Y,Y,Y,Y,Y,N,Y,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,N,N,N,N,Y,Y,N,N,N,N,N,N,N,N,N,N,,N,,,,,N,N,,,,N
 arkui_arkui_cangjie_wrapper,@arkui_cangjie_wrapper,N,N,N,Y,Y,Y,Y,Y,N,Y,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,N,N,N,N,Y,Y,N,N,N,N,N,N,N,N,N,N,,N,,,,,N,N,,,,N
-interface_sdk_cangjie,@sdk_cangjie,N,N,N,Y,Y,Y,Y,Y,N,Y,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,Y,N,N,N,Y,Y,N,N,N,N,N,N,N,N,N,N,,N,,,,,N,N,,,,N
+interface_sdk_cangjie,@sdk_cangjie,N,N,N,Y,Y,Y,Y,Y,N,Y,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,Y,N,N,N,N,Y,N,N,N,N,N,N,N,N,N,N,,N,,,,,N,N,,,,N
 third_party_cangjie_runtime,@cangjie_runtime,N,N,N,Y,Y,Y,Y,Y,N,Y,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,N,N,N,N,N,N,N,N,N,N,,N,,,,,N,N,,,,N
 third_party_cangjie_compiler,@ohos/cangjie_compiler,N,N,N,Y,Y,Y,Y,Y,N,Y,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,N,N,N,N,N,N,N,N,N,N,,N,,,,,N,N,,,,N
 third_party_cangjie_tools,@ohos/cangjie_tools,N,N,N,Y,Y,Y,Y,Y,N,Y,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,N,N,N,N,N,N,N,N,N,N,,N,,,,,N,N,,,,N
