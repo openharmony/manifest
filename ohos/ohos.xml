@@ -18,6 +18,7 @@
   <remote fetch="https://gitcode.com/openharmony" name="gitcode" review="https://gitcode.com/openharmony/"/>
   <remote fetch="https://gitcode.com/CPF-ApplicationTPC" name="gitcode-cpf-applicationtpc"/>
   <remote fetch="https://gitcode.com/zengjy" name="ohdiff-gitcode"/>
+  <remote fetch="https://gitcode.com/openharmony-sig" name="sig-gitcode" review="https://gitcode.com/openharmony-sig/" />
 
   <default remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1" sync-j="4"/>
 
@@ -548,4 +549,5 @@
   <project groups="default,ohos:standard,ohos:system" name="third_party_opencore-amr" path="third_party/opencore-amr" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
   <project groups="default,ohos:mini,ohos:small,ohos:standard,ohos:system" name="commonlibrary_qrcode_generator" path="commonlibrary/qrcode_generator" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
   <project groups="default,ohos:standard,ohos:system" name="osgearth" path="applications/standard/osgearth" remote="gitcode-cpf-applicationtpc" revision="refs/heads/main"/>
+  <project groups="default,ohos:standard,ohos:system" name="graphic_2d_engine" path="foundation/graphic/graphic_painter" remote="sig-gitcode" revision="master"/>
 </manifest>
