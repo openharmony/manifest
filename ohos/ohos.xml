@@ -16,6 +16,7 @@
 <manifest>
   <remote fetch="https://gitee.com/openharmony" name="origin" review="https://openharmony.gitee.com/openharmony/"/>
   <remote fetch="https://gitcode.com/openharmony" name="gitcode" review="https://gitcode.com/openharmony/"/>
+  <remote name="oneconnect" fetch="https://gitcode.com/ohos-oneconnect/" />
   <remote fetch="https://gitcode.com/CPF-ApplicationTPC" name="gitcode-cpf-applicationtpc"/>
   <remote fetch="https://gitcode.com/zengjy" name="ohdiff-gitcode"/>
   <remote fetch="https://gitcode.com/openharmony-sig" name="sig-gitcode" review="https://gitcode.com/openharmony-sig/" />
@@ -199,6 +200,7 @@
   <project groups="default,ohos:standard,ohos:system" name="developtools_hiperf" path="developtools/hiperf" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
   <project groups="default,ohos:mini,ohos:small,ohos:standard,ohos:system" name="developtools_global_resource_tool" path="developtools/global_resource_tool" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
   <project groups="default,ohos:standard,ohos:system" name="distributeddatamgr_relational_store" path="foundation/distributeddatamgr/relational_store" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
+  <project groups="default,ohos:standard,ohos:system" name="distributeddatamgr_file_share" path="foundation/distributeddatamgr/file_share" remote="oneconnect" revision="OpenHarmony_MobileOS_7.0.1" />
   <project groups="default,ohos:standard,ohos:system" name="distributeddatamgr_data_share" path="foundation/distributeddatamgr/data_share" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
   <project groups="default,ohos:standard,ohos:system" name="distributeddatamgr_preferences" path="foundation/distributeddatamgr/preferences" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
   <project groups="default,ohos:standard,ohos:system" name="distributeddatamgr_kv_store" path="foundation/distributeddatamgr/kv_store" remote="gitcode" revision="OpenHarmony_MobileOS_7.0.1"/>
